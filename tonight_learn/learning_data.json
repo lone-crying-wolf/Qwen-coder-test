@@ -1,0 +1,55 @@
+{
+  "outlines": {
+    "Python 编程基础": [
+      {
+        "topic": "函数与模块",
+        "subtopics": [
+          "def 定义函数，参数传递，返回值，模块导入"
+        ],
+        "estimated_time": 45,
+        "verification": "编写一个小工具脚本"
+      },
+      {
+        "topic": "数据结构",
+        "subtopics": [
+          "列表、字典、集合、元组的操作"
+        ],
+        "estimated_time": 60,
+        "verification": "实现一个数据管理小程序"
+      },
+      {
+        "topic": "面向对象",
+        "subtopics": [
+          "类与对象，继承，多态，封装"
+        ],
+        "estimated_time": 90,
+        "verification": "设计一个简单的类体系"
+      },
+      {
+        "topic": "文件操作",
+        "subtopics": [
+          "读写文本文件，JSON 处理"
+        ],
+        "estimated_time": 30,
+        "verification": "完成一个配置文件读取器"
+      }
+    ]
+  },
+  "progress": {
+    "Python 编程基础": {
+      "函数与模块": 30,
+      "数据结构": 0,
+      "面向对象": 0,
+      "文件操作": 0
+    }
+  },
+  "history": [
+    {
+      "timestamp": "2026-03-10T13:22:03.384596",
+      "direction": "Python 编程基础",
+      "topic": "函数与模块",
+      "old_progress": 0,
+      "new_progress": 30
+    }
+  ]
+}

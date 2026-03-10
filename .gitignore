@@ -1,0 +1,51 @@
+```gitignore
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.py~
+*.py.class
+*.pyc.class
+*.pyo.class
+*.pyd.class
+*.py~
+*.py.class~
+*.pyc.class~
+*.pyo.class~
+*.pyd.class~
+
+# Virtual environments
+venv/
+.venv/
+env/
+ENV/
+.ENV/
+
+# Build artifacts
+build/
+dist/
+*.egg-info/
+
+# Logs
+*.log
+
+# Environment files
+.env
+.env.local
+.env.*
+!*.env.example
+
+# IDE files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+```
+
+Wait, let me reconsider. The added files are only `tonight_learn/README.md`, `tonight_learn/learning_data.json`, and `tonight_learn/main.py` - these are all source/config files without any build artifacts, dependencies, or temp files in the changes. Following rule #6, I should output nothing.
+
+```gitignore
+
+```
